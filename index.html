@@ -2,18 +2,18 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-<meta name="google-site-verification" content="QePzF40XlLNj83q5reJGu_bZ176F0p7llF58QyQrtyo" />
-<meta name="naver-site-verification" content="7785c344f3becb86c6802d33c922c9904b49c6aa" />
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>오량농원 — 거제 사등면 비파 · 유자 · 제철 농산물 직거래</title>
   <meta name="description" content="경남 거제시 사등면 오량농원. 남해안 해풍을 맞고 자란 제철 비파 생과, 건조 비파잎, 묘목, 노지 유자 수확 소식과 채팅 직거래 안내." />
   <link rel="canonical" href="https://oryang.kr/" />
+  <meta name="google-site-verification" content="QePzF40XlLNj83q5reJGu_bZ176F0p7llF58QyQrtyo" />
+  <meta name="naver-site-verification" content="7785c344f3becb86c6802d33c922c9904b49c6aa" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="오량농원 (oryang.kr) — 거제 사등면 비파 · 유자 · 제철 직거래" />
   <meta property="og:description" content="남해안 해풍을 맞고 자란 거제 비파 생과, 건조 비파잎, 묘목, 노지 유자 수확 소식과 1클릭 채팅 문의." />
   <meta property="og:url" content="https://oryang.kr/" />
   <!-- Google AdSense: ca-pub-번호 확인 후 아래에 스크립트 추가 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9231361252632491" crossorigin="anonymous"></script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
@@ -208,11 +208,15 @@
             <label for="inq-product" class="block text-xs font-semibold text-stone-600 dark:text-stone-300 mb-1.5">문의 품목</label>
             <select id="inq-product" class="w-full min-h-[44px] px-3 rounded-xl border border-stone-300 dark:border-stone-700 bg-stone-50 dark:bg-stone-800 text-sm">
               <option value="비파 생과 (5~6월 제철 예약)">비파 생과 (5~6월 제철 예약)</option>
-              <option value="건조 비파잎">건조 비파잎</option>
-              <option value="비파 묘목">비파 묘목</option>
+              <option value="건조 비파잎 · 비파 묘목">건조 비파잎 · 비파 묘목</option>
               <option value="노지 유자 (유자청용)">노지 유자 (유자청용)</option>
+              <option value="두릅 (봄철 제철)">두릅 (봄철 제철)</option>
+              <option value="모과">모과</option>
+              <option value="은목서 · 금목서">은목서 · 금목서</option>
+              <option value="올리브 · 종려나무">올리브 · 종려나무</option>
+              <option value="동백나무 · 소귀나무">동백나무 · 소귀나무</option>
+              <option value="소나무 · 편백 · 홍매 정원수">소나무 · 편백 · 홍매 정원수</option>
               <option value="오량오이 · 키위">오량오이 · 키위</option>
-              <option value="정원수 (홍매 · 동백나무 · 편백)">정원수 (홍매 · 동백나무 · 편백)</option>
             </select>
           </div>
 
@@ -286,23 +290,23 @@
       </div>
       <div class="pt-1"><button id="privacy-open-btn" type="button" class="text-xs underline text-stone-500 dark:text-stone-400 hover:text-amber-600 transition">개인정보처리방침 · 사이트 운영 안내</button></div>
       <p class="text-xs text-stone-400 dark:text-stone-500">
-        © 오량농원 (oryang.kr) · 경남 거제시 사등면 · 운영시간 매일 09:00 ~ 20:00 (방문 수령 및 직거래 문의는 채팅으로 주세요)
+        © 오량농원 · 경남 거제시 사등면 · 운영시간 매일 09:00 ~ 20:00 ·
+        <button id="open-privacy-btn" type="button" class="underline hover:text-stone-600 dark:hover:text-stone-300">개인정보처리방침</button>
       </p>
     </div>
   </footer>
 
-
-  <!-- Privacy Modal -->
+  <!-- Privacy Policy Modal -->
   <div id="privacy-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
-    <div class="max-w-lg w-full rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 sm:p-6 space-y-3 shadow-xl">
+    <div class="max-w-lg w-full rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-6 space-y-3 shadow-xl">
       <div class="flex items-center justify-between">
-        <h3 id="privacy-title" class="text-base font-bold">개인정보처리방침 및 운영 안내</h3>
-        <button id="privacy-close-btn" type="button" class="min-h-[36px] min-w-[36px] rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800 text-sm font-bold">✕</button>
+        <h3 id="privacy-title" class="text-base font-bold">개인정보처리방침 및 쿠키 안내</h3>
+        <button id="close-privacy-btn" type="button" class="min-h-[36px] min-w-[36px] rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800 font-bold">✕</button>
       </div>
       <div class="text-xs sm:text-sm text-stone-600 dark:text-stone-300 space-y-2 leading-relaxed">
-        <p><strong>1. 개인정보 수집 및 이용</strong>: 오량농원 안내 페이지(oryang.kr)는 별도의 회원가입이나 서버 저장을 하지 않으며, 1클릭 문의 문구 생성 내용은 사용자 브라우저에서만 처리됩니다.</p>
-        <p><strong>2. 쿠키 및 광고</strong>: 본 사이트는 향후 Google 애드센스 등 제3자 광고 서비스를 통해 맞춤형 광고를 제공할 수 있으며, 이 과정에서 쿠키가 사용될 수 있습니다. 사용자는 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다.</p>
-        <p><strong>3. 운영 주체</strong>: 오량농원 (경남 거제시 사등면 · 문의: sjna14@naver.com)</p>
+        <p>1. 오량농원 안내 사이트(oryang.kr)는 별도의 회원가입이나 서버 저장 없이 운영되며, 방문자의 개인정보를 직접 수집·저장하지 않습니다.</p>
+        <p>2. 직거래 및 수목 문의는 당근 채팅, 카카오톡 채널, 이메일 등 외부 공식 채널을 통해 진행됩니다.</p>
+        <p>3. 본 사이트는 Google 애드센스 광고 게재를 위해 제3자 공급업체(Google)가 쿠키를 사용하여 이전 방문 기록을 바탕으로 맞춤형 광고를 제공할 수 있습니다. 사용자는 Google 광고 설정에서 맞춤 광고를 해제할 수 있습니다.</p>
       </div>
     </div>
   </div>
@@ -357,13 +361,13 @@
         { m: 1, status: '사계절 품목', items: ['건조 비파잎', '비파 묘목', '정원수 문의'], note: '겨울철 따뜻한 비파잎 차로 많이 찾으시는 시기입니다.' },
         { m: 2, status: '사계절 품목', items: ['건조 비파잎', '비파 묘목', '정원수 문의'], note: '봄 식재를 앞두고 비파 묘목 및 정원수 상담이 시작됩니다.' },
         { m: 3, status: '식재 · 관리기', items: ['비파 묘목', '홍매·동백·편백 정원수', '건조 비파잎'], note: '봄철 묘목 심기 적기이며, 비파 나무 새순 관리가 시작됩니다.' },
-        { m: 4, status: '수확 준비', items: ['비파 묘목', '건조 비파잎', '생과 예약 알림'], note: '5~6월 비파 생과 수확 전 당근 단골 알림 신청을 받습니다.' },
+        { m: 4, status: '봄 두릅 수확', items: ['두릅', '비파 묘목', '은목서·금목서·올리브 식재'], note: '봄철 햇두릅 수확과 함께 따뜻한 남부 난대수종 식재 문의가 활발한 시기입니다.' },
         { m: 5, status: '비파 생과 제철', items: ['비파 생과 (1kg 6,000원~)', '건조 비파잎', '비파 묘목'], note: '남해안 해풍을 맞은 햇비파 수확이 시작됩니다. 당근 소식으로 물량 안내!' },
         { m: 6, status: '비파 생과 절정', items: ['비파 생과 (1kg 6,000원~)', '건조 비파잎', '비파 묘목'], note: '비파 생과 수확이 마무리되는 시기로, 소량 직거래 물량이 빠르게 소진됩니다.' },
         { m: 7, status: '사계절 품목', items: ['건조 비파잎', '비파 묘목', '정원수 문의'], note: '생과 수확 후 여름철 관리 및 건조 비파잎 상시 문의 기간입니다.' },
         { m: 8, status: '사계절 품목', items: ['건조 비파잎', '비파 묘목', '정원수 문의'], note: '여름철 비파잎 차·입욕 활용 문의가 이어집니다.' },
-        { m: 9, status: '가을 수확', items: ['오량오이', '키위', '건조 비파잎', '비파 묘목'], note: '가을 제철 오이와 키위 수확 소식을 함께 전해드립니다.' },
-        { m: 10, status: '가을 수확', items: ['오량오이', '키위', '비파 새순 · 잎', '묘목'], note: '수확한 오량오이와 가을철 농원 작물 직거래 기간입니다.' },
+        { m: 9, status: '가을 개화 · 수확', items: ['모과', '은목서·금목서(개화)', '오량오이·키위'], note: '은목서·금목서 향기가 퍼지고, 모과·오이·키위 등 가을 작물을 만나는 시기입니다.' },
+        { m: 10, status: '가을 수확', items: ['모과', '키위', '오량오이', '동백·소나무·정원수'], note: '노랗게 익은 모과와 가을 수확물, 정원수 식재 문의를 받는 기간입니다.' },
         { m: 11, status: '유자 수확 준비', items: ['노지 유자 (예약)', '건조 비파잎', '정원수'], note: '노지 유자가 노랗게 익어가며 유자청 담그기 문의가 시작됩니다.' },
         { m: 12, status: '유자 제철', items: ['노지 유자 (유자청용)', '건조 비파잎', '비파 묘목', '정원수'], note: '거제 사등면 노지 유자 수확! 향이 진해 유자청 담그기에 가장 좋습니다.' }
       ];
@@ -410,12 +414,17 @@
 
       // 3. Products
       const PRODUCTS = [
-        { id: 'loquat-fresh', name: '비파 생과', cat: '제철 생과', season: '5~6월 수확', price: '1kg당 6,000원~', desc: '수확 기간이 짧아 제철 소식으로 먼저 안내드리는 대표 생과입니다.', selectVal: '비파 생과 (5~6월 제철 예약)' },
-        { id: 'loquat-leaf', name: '건조 비파잎', cat: '사계절 품목', season: '사계절 문의', price: '채팅 문의', desc: '사계절 내내 차나 생활용으로 활용하실 수 있도록 정성껏 말린 비파잎입니다.', selectVal: '건조 비파잎' },
-        { id: 'loquat-tree', name: '비파 묘목', cat: '정원수·묘목', season: '사계절 문의', price: '채팅 문의', desc: '가정 텃밭이나 농원에 심기 좋은 튼튼한 비파 묘목입니다.', selectVal: '비파 묘목' },
-        { id: 'yuja', name: '노지 유자', cat: '제철 생과', season: '11~12월 수확', price: '채팅 문의', desc: '남해안 햇살을 받고 자라 향이 진하며 유자청 담그기에 좋습니다.', selectVal: '노지 유자 (유자청용)' },
-        { id: 'cucumber-kiwi', name: '오량오이 · 키위', cat: '제철 생과', season: '가을 수확', price: '채팅 문의', desc: '수확 시기에 맞춰 소량 직거래로 안내해 드리는 농원 제철 작물입니다.', selectVal: '오량오이 · 키위' },
-        { id: 'garden-trees', name: '홍매 · 동백 · 편백 정원수', cat: '정원수·묘목', season: '사계절 문의', price: '수종별 문의', desc: '매실 정원수 홍매, 동백나무, 편백 등 정원·조경용 나무를 문의받습니다.', selectVal: '정원수 (홍매 · 동백나무 · 편백)' }
+        { id: 'loquat-fresh', name: '비파 생과', cat: '제철 생과', season: '5~6월 생과 / 연중 잎·묘목', price: '생과 1kg 6,000원~', desc: '수확 기간이 짧은 5~6월 제철 비파 생과와 사계절 문의 가능한 건조 비파잎·비파 묘목입니다.', selectVal: '비파 생과 (5~6월 제철 예약)' },
+        { id: 'yuja', name: '노지 유자', cat: '제철 생과', season: '11~12월 수확', price: '채팅 문의', desc: '남해안 해풍과 햇살을 맞고 자라 향이 진해 유자청·유자차 담그기에 좋습니다.', selectVal: '노지 유자 (유자청용)' },
+        { id: 'dureup', name: '두릅', cat: '제철 생과', season: '4월 봄 수확', price: '채팅 문의', desc: '봄철 짧게 올라오는 향긋한 햇두릅을 수확 시기에 맞춰 소량 직거래합니다.', selectVal: '두릅 (봄철 제철)' },
+        { id: 'mogwa', name: '모과', cat: '제철 생과', season: '9~10월 수확', price: '채팅 문의', desc: '향기가 진한 가을 모과로, 모과청·모과차나 실내 방향용으로 인기가 많습니다.', selectVal: '모과' },
+        { id: 'osmanthus', name: '은목서 · 금목서', cat: '정원수·묘목', season: '사계절 문의', price: '수형별 문의', desc: '가을철 진한 만리향 꽃을 피우는 남해안 대표 정원수 은목서와 금목서입니다.', selectVal: '은목서 · 금목서' },
+        { id: 'olive-palm', name: '올리브 · 종려나무', cat: '정원수·묘목', season: '사계절 문의', price: '수형별 문의', desc: '따뜻한 남부 기후와 잘 어울려 정원·카페 조경수로 인기가 높은 올리브와 종려나무입니다.', selectVal: '올리브 · 종려나무' },
+        { id: 'camellia-bayberry', name: '동백나무 · 소귀나무', cat: '정원수·묘목', season: '사계절 문의', price: '수형별 문의', desc: '겨울·초봄 붉은 꽃을 피우는 거제 동백나무와 상록 난대수종 소귀나무입니다.', selectVal: '동백나무 · 소귀나무' },
+        { id: 'loquat-leaf', name: '건조 비파잎', cat: '사계절 품목', season: '사계절 문의', price: '채팅 문의', desc: '사계절 내내 차나 생활용으로 활용하실 수 있도록 정성껏 말린 비파잎입니다.', selectVal: '건조 비파잎 · 비파 묘목' },
+        { id: 'loquat-tree', name: '비파 묘목', cat: '정원수·묘목', season: '사계절 문의', price: '채팅 문의', desc: '가정 텃밭이나 농원에 심기 좋은 튼튼한 비파 묘목입니다.', selectVal: '건조 비파잎 · 비파 묘목' },
+        { id: 'garden-trees', name: '홍매 · 동백 · 편백 · 소나무', cat: '정원수·묘목', season: '사계절 문의', price: '수종별 문의', desc: '매실 정원수 홍매, 동백나무, 편백, 소나무 등 정원·조경용 나무를 문의받습니다.', selectVal: '소나무 · 편백 · 홍매 정원수' },
+        { id: 'cucumber-kiwi', name: '오량오이 · 키위', cat: '제철 생과', season: '가을 수확', price: '채팅 문의', desc: '수확 시기에 맞춰 소량 직거래로 안내해 드리는 농원 제철 작물입니다.', selectVal: '오량오이 · 키위' }
       ];
 
       const CATEGORIES = ['전체', '제철 생과', '사계절 품목', '정원수·묘목'];
@@ -536,39 +545,39 @@
         {
           id: 'g4',
           tag: '묘목',
-          title: '비파 묘목 식재 시기 및 배수 관리',
-          summary: '남부 지방 및 가정 텃밭에서 비파 묘목을 건강하게 키우는 팁',
+          title: '비파 · 올리브 · 금목서 난대수종 식재 및 배수 관리',
+          summary: '남부 지방 정원에서 비파·은목서·금목서·올리브·종려를 건강하게 키우는 팁',
           steps: [
-            '해가 잘 들고 물 빠짐이 좋은(배수가 원활한) 양지바른 곳을 골라 심으세요.',
+            '비파, 올리브, 은목서·금목서는 공통적으로 해가 잘 들고 물 빠짐이 좋은(배수가 원활한) 양지바른 곳을 좋아합니다.',
             '식재 시 뿌리가 꺾이지 않게 구덩이를 넉넉히 파고, 심은 직후 흙이 밀착되도록 물을 충분히 줍니다.',
-            '초겨울 강풍이나 서리가 심한 지역에서는 어린 묘목 주변에 방풍 처리를 해주면 좋습니다.'
+            '내륙이나 찬 바람이 강한 곳에서는 어린 나무일 때 초겨울 방풍 처리를 해주면 월동에 도움이 됩니다.'
           ]
         },
         {
           id: 'g5',
-          tag: '비파 생과',
-          title: '맛있는 비파 생과 고르는 법과 후숙 기준',
-          summary: '수확 직후 바로 먹을 때와 조금 더 달콤하게 즐기는 구분 요령',
+          tag: '모과·두릅',
+          title: '모과청 담그기 & 봄 두릅 손질 요령',
+          summary: '가을 모과와 봄철 두릅을 깔끔하게 손질하고 보관하는 방법',
           steps: [
-            '겉면의 솜털이 고르게 살아 있고 전체적으로 진한 주황빛을 띠는 열매가 잘 익은 비파입니다.',
-            '단단한 식감을 좋아하시면 수령 당일 바로 드시고, 부드럽고 단맛이 진한 맛을 원하시면 서늘한 실온에 하루 정도 두었다가 드세요.',
-            '한 번에 다 드시기 어려울 때는 껍질과 씨를 제거한 뒤 과육만 소분해 냉동 보관하시면 스무디나 청으로 활용하기 좋습니다.'
+            '모과는 껍질의 유분과 먼지를 깨끗이 씻어 물기를 말린 뒤 얇게 썰어 씨를 빼고 설탕 1:1 비율로 모과청을 담급니다.',
+            '두릅은 밑동의 딱딱한 부분과 겉껍질을 살짝 다듬은 뒤, 끓는 물에 소금을 약간 넣고 20~30초 내외로 짧게 데쳐 찬물에 헹굽니다.',
+            '데친 두릅은 물기를 꼭 짜서 초고추장과 함께 드시면 봄철 특유의 향과 아삭한 식감을 살릴 수 있습니다.'
           ]
         },
         {
           id: 'g6',
-          tag: '유자',
-          title: '완성된 유자청 보관 기간과 겨울철 활용법',
-          summary: '노지 유자로 담근 유자청을 오래 신선하게 보관하는 방법',
+          tag: '묘목',
+          title: '은목서 · 금목서 · 동백 · 소나무 정원수 관리',
+          summary: '가을 향기가 매력적인 만리향과 사계절 상록 정원수 기본 관리법',
           steps: [
-            '설탕이 모두 녹아 국물이 맑아지면 직사광선을 피해 서늘한 곳에 두었다가 냉장 보관으로 옮겨 주세요.',
-            '덜어 드실 때는 반드시 물기가 없는 깨끗한 숟가락을 사용해야 곰팡이 없이 오래 드실 수 있습니다.',
-            '따뜻한 유자차 외에도 탄산수에 섞어 유자에이드로 드시거나, 샐러드 드레싱·요리 소스로도 잘 어울립니다.'
+            '은목서와 금목서는 9~10월에 진한 꽃향기를 내므로 햇볕이 잘 드는 마당이나 입구 쪽에 심으면 좋습니다.',
+            '동백나무와 소귀나무는 통풍과 배수가 잘되는 토양에서 건강하게 자라며, 과습을 피하는 것이 중요합니다.',
+            '소나무·편백·홍매 등 정원수는 수형과 식재 장소에 따라 관리가 달라지므로 채팅으로 문의하시면 맞춤 안내해 드립니다.'
           ]
         }
       ];
 
-      const GUIDE_TAGS = ['전체', '비파 생과', '비파잎', '유자', '묘목'];
+      const GUIDE_TAGS = ['전체', '비파 생과', '비파잎', '유자', '묘목', '모과·두릅'];
       let activeGuideTag = '전체';
       let guideKeyword = '';
       let openGuideId = 'g1';
@@ -713,10 +722,30 @@
           <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${n.desc}</p>
         </a>
       `).join('');
+
+      // 7. Privacy Modal
+      const privacyModal = document.getElementById('privacy-modal');
+      const openPrivacyBtn = document.getElementById('open-privacy-btn');
+      const footerPrivacyBtn = document.getElementById('privacy-open-btn');
+      const closePrivacyBtn = document.getElementById('close-privacy-btn');
+
+      const openPrivacyModal = () => {
+        privacyModal.classList.remove('hidden');
+        privacyModal.classList.add('flex');
+      };
+      openPrivacyBtn?.addEventListener('click', openPrivacyModal);
+      footerPrivacyBtn?.addEventListener('click', openPrivacyModal);
+      closePrivacyBtn?.addEventListener('click', () => {
+        privacyModal.classList.add('hidden');
+        privacyModal.classList.remove('flex');
+      });
+      privacyModal?.addEventListener('click', (e) => {
+        if (e.target === privacyModal) {
+          privacyModal.classList.add('hidden');
+          privacyModal.classList.remove('flex');
+        }
+      });
     });
   </script>
-<script>
-document.addEventListener('DOMContentLoaded',function(){var m=document.getElementById('privacy-modal');var o=document.getElementById('privacy-open-btn');var c=document.getElementById('privacy-close-btn');if(o&&m){o.addEventListener('click',function(){m.classList.remove('hidden');m.classList.add('flex');});}if(c&&m){c.addEventListener('click',function(){m.classList.add('hidden');m.classList.remove('flex');});}if(m){m.addEventListener('click',function(e){if(e.target===m){m.classList.add('hidden');m.classList.remove('flex');}});}});
-</script>
 </body>
 </html>
