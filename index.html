@@ -14,6 +14,33 @@
   <meta property="og:url" content="https://oryang.kr/" />
   <!-- Google AdSense: ca-pub-번호 확인 후 아래에 스크립트 추가 -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9231361252632491" crossorigin="anonymous"></script>
+  <meta property="og:image" content="https://oryang.kr/og-banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/png" href="/icon-192.png" />
+  <meta name="theme-color" content="#d97706" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "오량농원",
+    "url": "https://oryang.kr/",
+    "image": "https://oryang.kr/og-banner.png",
+    "description": "경남 거제시 사등면에서 남해안 해풍을 맞고 자란 비파 생과, 건조 비파잎, 비파 묘목, 노지 유자 등 제철 농산물을 직거래로 안내하는 오량농원입니다.",
+    "areaServed": "경상남도 거제시 사등면",
+    "openingHours": "Mo-Su 09:00-20:00",
+    "email": "sjna14@naver.com",
+    "sameAs": [
+      "https://www.daangn.com/kr/local-profile/ykm7wcdexdgb/?referrer=share",
+      "https://pf.kakao.com/_GAFKX",
+      "https://blog.naver.com/oryangfarm",
+      "https://www.youtube.com/@oryangfarm",
+      "https://www.instagram.com/oryangfarm/"
+    ]
+  }
+  </script>
+  <!-- [GA4 / Clarity / 애드센스 코드 붙여넣기 위치] -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
@@ -746,6 +773,13 @@
         }
       });
     });
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>
