@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oryang.kr/sitemap.xml
