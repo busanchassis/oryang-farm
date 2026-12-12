@@ -1,9 +1,21 @@
 {
   "name": "오량농원 — 거제 사등면 비파 · 유자",
   "short_name": "오량농원",
+  "description": "경남 거제시 사등면 오량농원 수확 캘린더, 비파·유자 활용 가이드 및 채팅 문의",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafaf9",
   "theme_color": "#d97706",
-  "description": "경남 거제시 사등면 오량농원 수확 캘린더 · 품목 안내 · 1클릭 채팅 문의"
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
