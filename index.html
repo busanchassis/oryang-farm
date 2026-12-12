@@ -18,6 +18,7 @@
   <meta property="og:title" content="오량농원 (oryang.kr) — 거제 사등면 비파 · 유자 · 제철 직거래" />
   <meta property="og:description" content="남해안 해풍을 맞고 자란 거제 비파 생과, 건조 비파잎, 묘목, 노지 유자 수확 소식과 1클릭 채팅 문의." />
   <meta property="og:url" content="https://oryang.kr/" />
+  <!-- Google AdSense: ca-pub-번호 확인 후 아래에 스크립트 추가 -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
@@ -49,7 +50,6 @@
       scrollbar-width: none;
     }
   </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9231361252632491" crossorigin="anonymous"></script>
 </head>
 <body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 transition-colors duration-200 antialiased">
 
@@ -289,11 +289,28 @@
         <span class="text-stone-300 dark:text-stone-700">·</span>
         <a href="mailto:sjna14@naver.com" class="text-stone-700 dark:text-stone-200 hover:text-amber-600 transition">✉️ 이메일 문의</a>
       </div>
+      <div class="pt-1"><button id="privacy-open-btn" type="button" class="text-xs underline text-stone-500 dark:text-stone-400 hover:text-amber-600 transition">개인정보처리방침 · 사이트 운영 안내</button></div>
       <p class="text-xs text-stone-400 dark:text-stone-500">
         © 오량농원 (oryang.kr) · 경남 거제시 사등면 · 운영시간 매일 09:00 ~ 20:00 (방문 수령 및 직거래 문의는 채팅으로 주세요)
       </p>
     </div>
   </footer>
+
+
+  <!-- Privacy Modal -->
+  <div id="privacy-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="max-w-lg w-full rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 sm:p-6 space-y-3 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 id="privacy-title" class="text-base font-bold">개인정보처리방침 및 운영 안내</h3>
+        <button id="privacy-close-btn" type="button" class="min-h-[36px] min-w-[36px] rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800 text-sm font-bold">✕</button>
+      </div>
+      <div class="text-xs sm:text-sm text-stone-600 dark:text-stone-300 space-y-2 leading-relaxed">
+        <p><strong>1. 개인정보 수집 및 이용</strong>: 오량농원 안내 페이지(oryang.kr)는 별도의 회원가입이나 서버 저장을 하지 않으며, 1클릭 문의 문구 생성 내용은 사용자 브라우저에서만 처리됩니다.</p>
+        <p><strong>2. 쿠키 및 광고</strong>: 본 사이트는 향후 Google 애드센스 등 제3자 광고 서비스를 통해 맞춤형 광고를 제공할 수 있으며, 이 과정에서 쿠키가 사용될 수 있습니다. 사용자는 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다.</p>
+        <p><strong>3. 운영 주체</strong>: 오량농원 (경남 거제시 사등면 · 문의: sjna14@naver.com)</p>
+      </div>
+    </div>
+  </div>
 
   <!-- Toast -->
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-stone-950 text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-200"></div>
@@ -531,6 +548,28 @@
             '식재 시 뿌리가 꺾이지 않게 구덩이를 넉넉히 파고, 심은 직후 흙이 밀착되도록 물을 충분히 줍니다.',
             '초겨울 강풍이나 서리가 심한 지역에서는 어린 묘목 주변에 방풍 처리를 해주면 좋습니다.'
           ]
+        },
+        {
+          id: 'g5',
+          tag: '비파 생과',
+          title: '맛있는 비파 생과 고르는 법과 후숙 기준',
+          summary: '수확 직후 바로 먹을 때와 조금 더 달콤하게 즐기는 구분 요령',
+          steps: [
+            '겉면의 솜털이 고르게 살아 있고 전체적으로 진한 주황빛을 띠는 열매가 잘 익은 비파입니다.',
+            '단단한 식감을 좋아하시면 수령 당일 바로 드시고, 부드럽고 단맛이 진한 맛을 원하시면 서늘한 실온에 하루 정도 두었다가 드세요.',
+            '한 번에 다 드시기 어려울 때는 껍질과 씨를 제거한 뒤 과육만 소분해 냉동 보관하시면 스무디나 청으로 활용하기 좋습니다.'
+          ]
+        },
+        {
+          id: 'g6',
+          tag: '유자',
+          title: '완성된 유자청 보관 기간과 겨울철 활용법',
+          summary: '노지 유자로 담근 유자청을 오래 신선하게 보관하는 방법',
+          steps: [
+            '설탕이 모두 녹아 국물이 맑아지면 직사광선을 피해 서늘한 곳에 두었다가 냉장 보관으로 옮겨 주세요.',
+            '덜어 드실 때는 반드시 물기가 없는 깨끗한 숟가락을 사용해야 곰팡이 없이 오래 드실 수 있습니다.',
+            '따뜻한 유자차 외에도 탄산수에 섞어 유자에이드로 드시거나, 샐러드 드레싱·요리 소스로도 잘 어울립니다.'
+          ]
         }
       ];
 
@@ -672,27 +711,13 @@
         { date: '3개월 전', title: '제철 키위 수확 안내', desc: '농원에서 직접 가꾼 제철 키위 수확 및 단골 소식 안내입니다.', url: 'https://www.daangn.com/kr/local-profile/ykm7wcdexdgb/?referrer=share' }
       ];
 
-      function renderNews(items) {
-        document.getElementById('news-grid').innerHTML = items.map((n) => `
+      document.getElementById('news-grid').innerHTML = NEWS_ITEMS.map((n) => `
         <a href="${n.url}" target="_blank" rel="noopener noreferrer" class="block rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 hover:border-amber-400 dark:hover:border-amber-600 transition space-y-1.5">
           <span class="text-xs font-medium text-amber-700 dark:text-amber-400">${n.date}</span>
           <h3 class="text-sm font-bold">${n.title}</h3>
           <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${n.desc}</p>
         </a>
       `).join('');
-      }
-      renderNews(NEWS_ITEMS);
-      (async () => {
-        try {
-          const res = await fetch('./data/feed.json', { cache: 'no-store' });
-          if (res.ok) {
-            const payload = await res.json();
-            if (Array.isArray(payload.items) && payload.items.length > 0) {
-              renderNews(payload.items);
-            }
-          }
-        } catch (e) {}
-      })();
     });
   </script>
 </body>
