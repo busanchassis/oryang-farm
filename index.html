@@ -720,5 +720,15 @@
       `).join('');
     });
   </script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var m=document.getElementById('privacy-modal');
+ var o=document.getElementById('privacy-open-btn');
+ var c=document.getElementById('privacy-close-btn');
+ if(o&&m){o.addEventListener('click',function(){m.classList.remove('hidden');m.classList.add('flex');});}
+ if(c&&m){c.addEventListener('click',function(){m.classList.add('hidden');m.classList.remove('flex');});}
+ if(m){m.addEventListener('click',function(e){if(e.target===m){m.classList.add('hidden');m.classList.remove('flex');}});}
+});
+</script>
 </body>
 </html>
