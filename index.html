@@ -124,7 +124,19 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
-  </style>
+  .oy-yuja-card{max-width:720px;margin:24px auto;padding:20px;border-radius:16px;border:1px solid #e7e5e4;background:#fff;color:#1c1917}
+.oy-yuja-title{margin:0 0 6px;font-size:1.25rem}
+.oy-yuja-sub{margin:0 0 16px;font-size:.875rem;color:#57534e}
+.oy-yuja-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:16px}
+.oy-yuja-field label{display:block;font-size:.78rem;font-weight:600;margin-bottom:6px}
+.oy-yuja-field input,.oy-yuja-field select{width:100%;box-sizing:border-box;min-height:42px;padding:8px 12px;border-radius:10px;border:1px solid #d6d3d1;background:#fafaf9}
+.oy-yuja-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+.oy-yuja-stat{padding:12px;border-radius:12px;background:#fffbeb;border:1px solid #fde68a}
+.oy-yuja-stat-label{font-size:.75rem;color:#78716c}
+.oy-yuja-stat-val{margin-top:4px;font-weight:700;color:#b45309}
+.oy-yuja-btn{min-height:42px;padding:0 16px;border:none;border-radius:10px;background:#d97706;color:#fff;font-weight:600;cursor:pointer}
+.oy-yuja-note{margin-top:10px;font-size:.78rem;color:#78716c}
+</style>
 </head>
 <body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 transition-colors duration-200 antialiased">
 
@@ -376,7 +388,8 @@
   </main>
 
   <!-- Footer (샤시랩 스타일 채널 상호 연결 푸터) -->
-  <footer class="mt-12 border-t border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900">
+  <section id="sec-yuja-calc" class="oy-yuja-card"><h2 class="oy-yuja-title">🍋 유자청 비율 계산기</h2><p class="oy-yuja-sub">노지 유자 무게를 입력하면 손질 후 필요한 설탕량과 권장 유리병 크기를 바로 계산합니다.</p><div class="oy-yuja-grid"><div class="oy-yuja-field"><label for="oy-yuja-kg">유자 원물 무게 (kg)</label><input id="oy-yuja-kg" type="number" min="0.5" max="100" step="0.5" value="3"></div><div class="oy-yuja-field"><label for="oy-yuja-yield">씨·꼭지 제거 수율</label><select id="oy-yuja-yield"><option value="0.75" selected>보통 (약 75% 남음)</option><option value="0.70">씨가 많은 편 (약 70%)</option><option value="0.80">과육이 실한 편 (약 80%)</option></select></div><div class="oy-yuja-field"><label for="oy-yuja-ratio">당도 비율 (손질 유자 : 설탕)</label><select id="oy-yuja-ratio"><option value="1.0" selected>기본 1 : 1</option><option value="0.8">덜 달게 1 : 0.8</option><option value="0.9">적당히 1 : 0.9</option></select></div></div><div class="oy-yuja-results"><div class="oy-yuja-stat"><div class="oy-yuja-stat-label">손질 후 유자</div><div id="oy-res-prep" class="oy-yuja-stat-val">-</div></div><div class="oy-yuja-stat"><div class="oy-yuja-stat-label">필요한 설탕</div><div id="oy-res-sugar" class="oy-yuja-stat-val">-</div></div><div class="oy-yuja-stat"><div class="oy-yuja-stat-label">권장 유리병 용량</div><div id="oy-res-jar" class="oy-yuja-stat-val">-</div></div><div class="oy-yuja-stat"><div class="oy-yuja-stat-label">예상 유자차 잔 수</div><div id="oy-res-cups" class="oy-yuja-stat-val">-</div></div></div><button type="button" id="oy-yuja-copy" class="oy-yuja-btn">재료 메모 복사하기</button><p class="oy-yuja-note">※ 종이컵 1컵(설탕 약 180g), 유자차 1잔(청 약 40g) 기준 추정치입니다. 위 20% 공간은 비워두세요.</p></section>
+<footer class="mt-12 border-t border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900">
     <div class="max-w-5xl mx-auto px-4 py-8 text-center space-y-4">
       <div class="flex flex-wrap justify-center items-center gap-3 text-sm font-semibold">
         <a href="https://www.daangn.com/kr/local-profile/ykm7wcdexdgb/?referrer=share" target="_blank" rel="noopener noreferrer" class="text-stone-700 dark:text-stone-200 hover:text-amber-600 transition">🥕 당근 비즈프로필</a>
@@ -852,5 +865,6 @@
       }
     });
   </script>
+<script>(function(){const kg=document.getElementById('oy-yuja-kg'),y=document.getElementById('oy-yuja-yield'),r=document.getElementById('oy-yuja-ratio');if(!kg)return;function calc(){const raw=Math.max(0.1,parseFloat(kg.value)||0),prep=Math.round(raw*1000*parseFloat(y.value)),sugar=Math.round(prep*parseFloat(r.value)),total=prep+sugar,jar=Math.ceil(total/1000*1.15*2)/2;document.getElementById('oy-res-prep').textContent=prep.toLocaleString()+' g';document.getElementById('oy-res-sugar').textContent=sugar.toLocaleString()+' g (약 '+(sugar/180).toFixed(1)+'컵)';document.getElementById('oy-res-jar').textContent=jar.toFixed(1)+' L 이상';document.getElementById('oy-res-cups').textContent='약 '+Math.round(total/40)+' 잔';return{raw,prep,sugar,jar,total}}[kg,y,r].forEach(e=>{e.addEventListener('input',calc);e.addEventListener('change',calc)});document.getElementById('oy-yuja-copy').addEventListener('click',async()=>{const d=calc();try{await navigator.clipboard.writeText('[오량농원 유자청 메모] 유자 '+d.raw+'kg, 손질 후 '+d.prep+'g, 설탕 '+d.sugar+'g, 유리병 '+d.jar.toFixed(1)+'L 이상 https://oryang.kr')}catch(e){}});calc()})();</script>
 </body>
 </html>
