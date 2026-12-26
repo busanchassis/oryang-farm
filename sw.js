@@ -1,4 +1,4 @@
-const CACHE_NAME = 'oryang-v2';
+const CACHE_NAME = 'oryang-v3';
 const URLS_TO_CACHE = ['/', '/index.html', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
